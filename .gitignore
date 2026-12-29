@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+*.egg-info/
+.eggs/
+
+# Build / distribution
+build/
+dist/
+dist-build/
+dist-release/
+*.spec.bak
+
+# Logs and local artifacts
+*.log
+translate.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.lnk
+
+# User data (default download/output paths when run from source)
+downloads/
+output/
